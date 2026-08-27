@@ -3,38 +3,19 @@
 </div>
 
 <p align="center">
-  Where Reselling Becomes Infrastructure <br>
-  Automation-first tools for professional resellers and botters. Designed to operate at scale in high-demand environments.
+  Custom software & automation for B2B companies and resellers. <br>
+  Built to run reliably, at scale.
 </p>
 
-<div align="center">
-  <a href="https://whop.com/pearl-solutions/pearl-solutions/" target="_blank">
-    🛒 <b>Get Access on Whop</b>
-  </a>
-</div>
-
 ---
 
-## 🚀 Overview
-
-**Pearl Solutions** provides powerful automation and management tools designed to optimize your online purchasing and payment workflows.
-
-Whether you’re managing infrastructure, scaling execution, or handling post-purchase workflows, our toolbox is built to keep systems running efficiently with:
-
-- 📧 **Advanced email & inbox automation**
-- 🤖 **Custom bots for monitoring, tasking, and execution**
-- 📦 **Shipping, address, and fulfillment workflow automation**
-- 👥 **Multi-account and session lifecycle management**
-- 🧰 **CLI-first tools with optional dashboards**
-
----
-
-## 🖇️ Links
-
-- 🌐 [Official Whop Page](https://whop.com/pearl-solutions)  
+- 🏢 Custom software development for businesses & B2B clients
+- 🔗 API integrations & internal tooling
+- 📦 Workflow automation (email, fulfillment, orders)
+- 🧰 CLI-first tools with optional dashboards
 
 ---
 
 <div align="center">
-  <sub>© 2025 Pearl Solutions. All rights reserved.</sub>
+  <sub>© 2026 Pearl Solutions. All rights reserved.</sub>
 </div>
